@@ -1,0 +1,41 @@
+* {
+    /* color: #000 !important; */
+}
+
+.bg-blue {
+    background-color: #011f93;
+    height: 100vh;
+    align-content: center;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.form{
+    border-radius: 12px;
+    background-color: #fff;
+    color: #000 !important; 
+        padding: 20px 30px;
+} 
+
+label{
+    font-size: 20px;
+}
+input{
+    border: 2px solid #534e4e !important;
+}
+.from-container{
+    padding: 20px;
+}
+
+.table-container{
+    
+}
+
+tr{
+    border: 2px solid #d1d1d1 !important;
+    margin-bottom: 5px;
+    height: 60px;
+}
+ td{
+    align-content: center;
+ }
